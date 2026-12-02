@@ -32,7 +32,7 @@ CXXFLAGS ?= -O2
 CXXFLAGS += -std=c++17 -Wall -Wextra -Wpedantic
 LDLIBS := -lbe -lroot
 
-.PHONY: all clean install package test
+.PHONY: all clean install hpkg test
 
 all: $(TARGET)
 
@@ -61,7 +61,7 @@ install: $(TARGET)
 	mkdir -p "$(TRACKER_ADDONS_DIR)"
 	copyattr --data -- $(TARGET) "$(TRACKER_ADDONS_DIR)/$(TARGET)"
 
-package: test $(TARGET) $(PACKAGE_INFO_TEMPLATE) ../ReName-Old/License
+hpkg: test $(TARGET) $(PACKAGE_INFO_TEMPLATE) ../ReName-Old/License
 	rm -rf "$(PACKAGE_ROOT)"
 	mkdir -p "$(PACKAGE_ROOT)/apps"
 	mkdir -p "$(PACKAGE_ROOT)/add-ons/Tracker"

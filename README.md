@@ -20,7 +20,7 @@ Build and test on Haiku:
 cd ReName
 make
 make test
-make package
+make hpkg
 ```
 
 The HPKG is created under `ReName/build/`.

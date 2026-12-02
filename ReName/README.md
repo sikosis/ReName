@@ -37,7 +37,7 @@ application can also be launched directly and files dropped into its window.
 Build a native Haiku package:
 
 ```sh
-make package
+make hpkg
 ```
 
 This runs the tests first. The package is written to
