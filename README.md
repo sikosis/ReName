@@ -17,7 +17,6 @@ source is retained unchanged in [`ReName-Old/`](ReName-Old/).
 Build and test on Haiku:
 
 ```sh
-cd ReName
 make
 make test
 make hpkg
