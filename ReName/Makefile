@@ -65,10 +65,10 @@ hpkg: test $(TARGET) $(PACKAGE_INFO_TEMPLATE) packaging/CC0-1.0
 	rm -rf "$(PACKAGE_ROOT)"
 	mkdir -p "$(PACKAGE_ROOT)/apps"
 	mkdir -p "$(PACKAGE_ROOT)/add-ons/Tracker"
-	mkdir -p "$(PACKAGE_ROOT)/documentation/packages/$(PACKAGE_NAME)"
+	mkdir -p "$(PACKAGE_ROOT)/data/licenses"
 	copyattr --data -- $(TARGET) "$(PACKAGE_ROOT)/apps/$(TARGET)"
 	ln -s ../../apps/$(TARGET) "$(PACKAGE_ROOT)/add-ons/Tracker/$(TARGET)"
-	cp packaging/CC0-1.0 "$(PACKAGE_ROOT)/documentation/packages/$(PACKAGE_NAME)/COPYING"
+	cp packaging/CC0-1.0 "$(PACKAGE_ROOT)/data/licenses/CC0-1.0"
 	sed -e 's/@VERSION@/$(VERSION)/g' \
 		-e 's/@REVISION@/$(PACKAGE_REVISION)/g' \
 		-e 's/@ARCHITECTURE@/$(PACKAGE_ARCH)/g' \
