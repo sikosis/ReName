@@ -41,7 +41,7 @@ make hpkg
 ```
 
 This runs the tests first. The package is written to
-`build/rename-0.14-1-<architecture>.hpkg`. It installs the standalone application
+`build/rename-0.14-2-<architecture>.hpkg`. It installs the standalone application
 and exposes the same executable as a Tracker add-on. Open the HPKG in HaikuDepot
 to install it.
 
