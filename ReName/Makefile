@@ -61,14 +61,14 @@ install: $(TARGET)
 	mkdir -p "$(TRACKER_ADDONS_DIR)"
 	copyattr --data -- $(TARGET) "$(TRACKER_ADDONS_DIR)/$(TARGET)"
 
-hpkg: test $(TARGET) $(PACKAGE_INFO_TEMPLATE) ../ReName-Old/License
+hpkg: test $(TARGET) $(PACKAGE_INFO_TEMPLATE) packaging/CC0-1.0
 	rm -rf "$(PACKAGE_ROOT)"
 	mkdir -p "$(PACKAGE_ROOT)/apps"
 	mkdir -p "$(PACKAGE_ROOT)/add-ons/Tracker"
 	mkdir -p "$(PACKAGE_ROOT)/documentation/packages/$(PACKAGE_NAME)"
 	copyattr --data -- $(TARGET) "$(PACKAGE_ROOT)/apps/$(TARGET)"
 	ln -s ../../apps/$(TARGET) "$(PACKAGE_ROOT)/add-ons/Tracker/$(TARGET)"
-	cp ../ReName-Old/License "$(PACKAGE_ROOT)/documentation/packages/$(PACKAGE_NAME)/COPYING"
+	cp packaging/CC0-1.0 "$(PACKAGE_ROOT)/documentation/packages/$(PACKAGE_NAME)/COPYING"
 	sed -e 's/@VERSION@/$(VERSION)/g' \
 		-e 's/@REVISION@/$(PACKAGE_REVISION)/g' \
 		-e 's/@ARCHITECTURE@/$(PACKAGE_ARCH)/g' \
